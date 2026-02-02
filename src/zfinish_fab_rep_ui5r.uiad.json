@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Finish Fabric Folding Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Finish Fabric Folding Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zfinishfebrep"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_10D31036FC2F631E4941D36F713E57B318639DBC_TM",
+    "semanticObject": "ZFINISH_FAB_REP_3",
+    "action": "ReportDisplay",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_10D31036FC2F631E4941D36F713E57B318639DBC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Finish Fabric Folding Report",
+        "subtitle": "ZPP"
+      }
+    }
+  ]
+}

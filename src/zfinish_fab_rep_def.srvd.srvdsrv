@@ -1,0 +1,4 @@
+@EndUserText.label: 'ZFINISH_FAB_REP_DEF'
+define service ZFINISH_FAB_REP_DEF {
+  expose ZFINISH_FAB_CUBE;
+}
